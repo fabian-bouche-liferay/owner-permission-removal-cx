@@ -1,0 +1,16 @@
+assemble:
+  - include:
+      - "**/*.js"
+      - package.json
+owner-permission-removal-workflow-action-user-agent:
+    .serviceAddress: localhost:3001
+    .serviceScheme: http
+    name: Owner Permission Removal Workflow Action User Agent
+    scopes:
+        -   Liferay.Headless.Delivery.everything
+    type: oAuthApplicationUserAgent
+owner-permission-removal-workflow-action:
+    name: Owner Permission Removal Workflow Action
+    oAuth2ApplicationExternalReferenceCode: owner-permission-removal-workflow-action-user-agent
+    resourcePath: /workflow/action/remove-owner-permissions
+    type: workflowAction
